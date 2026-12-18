@@ -96,7 +96,7 @@ Participants receive an interactive storymap recreating their walking experience
     </td>
     <td>
       <a href="https://jkerryn.github.io/our-neighborhood-walk-project/our-neighborhood-walk/stories/goose/goose.html">
-        <img src="https://jkerryn.github.io/our-neighborhood-walk-project/our-neighborhood-walk/goose-card.png" width="300" alt="Goose"/>
+        <img src="https://jkerryn.github.io/our-neighborhood-walk-project/our-neighborhood-walk/img/goose-card.png" width="300" alt="Goose"/>
       </a>
       <strong>Goose's Neighborhood Walk</strong><br/>
     </td>
