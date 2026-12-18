@@ -94,8 +94,6 @@ Participants receive an interactive storymap recreating their walking experience
       </a>
       <strong>Jackson and Mavis' Neighborhood Walk</strong><br/>
     </td>
-  </tr>
-  <tr>
     <td>
       <a href="https://jkerryn.github.io/our-neighborhood-walk-project/our-neighborhood-walk/stories/goose/goose.html">
         <img src="https://jkerryn.github.io/our-neighborhood-walk-project/our-neighborhood-walk/goose-card.png" width="300" alt="Goose"/>
